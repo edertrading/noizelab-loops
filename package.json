@@ -1,0 +1,13 @@
+{
+  "name": "noizelab-loops",
+  "private": true,
+  "type": "module",
+  "description": "Loops para NOIZELAB Code (CC0)",
+  "scripts": {
+    "test": "node scripts/readme.mjs --check && node scripts/validate.mjs",
+    "readme": "node scripts/readme.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1"
+  }
+}

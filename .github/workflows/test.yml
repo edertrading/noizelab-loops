@@ -1,0 +1,18 @@
+# Corre cada loop con el motor real de NoizeLab (https://noizelab.org/code/engine.js) y revisa
+# que el README esté al día. Se ejecuta en cada push y en cada pull request.
+name: Probar loops
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm test

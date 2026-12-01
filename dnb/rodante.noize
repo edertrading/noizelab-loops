@@ -1,0 +1,10 @@
+// Drum & bass rodante · Rolling drum & bass
+// 174 bpm · autor: IA · CC0 · noizelab.org
+bpm(174)
+
+$: s("bd ~ ~ ~ ~ ~ ~ ~ ~ ~ bd ~ ~ ~ ~ ~, ~ ~ ~ ~ sd ~ ~ ~ ~ ~ ~ ~ sd ~ ~ ~").gain(0.95)
+$: s("hh*16").gain(0.22).humanize(0.3)
+$: s("~ rim ~ ~").every(2, x => x.fast(2)).gain(0.3)
+
+$: note("<e1 e1 g1 d1>*2").s("bass").lpf(sine.range(200, 900).slow(4)).duck(0.5).gain(0.8)
+$: chord("<Em9 Cmaj7>").anchor("c4").s("strings").attack(0.4).room(0.5).gain(0.3)

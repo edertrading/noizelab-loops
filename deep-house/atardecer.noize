@@ -1,0 +1,12 @@
+// Deep house al atardecer · Sunset deep house
+// 120 bpm · autor: IA · CC0 · noizelab.org
+bpm(120)
+
+$: s("bd*4").gain(0.9)
+$: s("~ cp").room(0.3).gain(0.5)
+$: s("[~ hh]*4, hh*16").gain("0.35 0.12").swing(0.3)
+$: s("~ ~ ~ shaker ~ ~ shaker ~").gain(0.3)
+
+$: chord("<Fm9 Bbm9 Eb9 Abmaj9>").anchor("c4").s("organ")
+  .lpf(1400).room(0.4).gain(0.4).duck(0.6)
+$: note("<f1 bb1 eb1 ab1>*4").s("sub").legato(0.5).duck(0.6).gain(0.7)

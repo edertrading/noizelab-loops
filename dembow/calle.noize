@@ -1,0 +1,10 @@
+// Dembow de calle · Street dembow
+// 96 bpm · autor: IA · CC0 · noizelab.org
+bpm(96)
+
+$: s("bd ~ ~ bd, ~ ~ sd ~ ~ sd ~ ~").fast(1).gain(0.9)
+$: s("hh*8").gain(0.3).swing(0.15)
+$: s("~ conga ~ conga:1 conga ~ conga:2 ~").gain(0.4)
+
+$: note("<a1 a1 f1 g1>").s("808").legato(0.9).gain(0.8)
+$: chord("<Am F C G>").anchor("c4").s("pluck").arp("up", 8).room(0.3).gain(0.35)

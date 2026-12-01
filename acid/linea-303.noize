@@ -1,0 +1,10 @@
+// Línea acid · Acid line
+// 128 bpm · autor: IA · CC0 · noizelab.org
+bpm(128)
+
+$: s("bd*4, [~ hh]*4").gain(0.85)
+$: s("~ cp").room(0.2).gain(0.5)
+
+$: note("c2 c2 c3 c2 eb2 c2 g1 c2 c2 bb1 c2 c3 c2 f2 eb2 c2")
+  .s("acid").lpf(sine.range(400, 3200).slow(16)).res(18)
+  .glide("0 0 0.05 0 0 0 0.05 0").duck(0.4).gain(0.6)

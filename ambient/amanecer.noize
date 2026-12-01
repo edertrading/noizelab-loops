@@ -1,0 +1,9 @@
+// Amanecer ambient · Ambient sunrise
+// 70 bpm · autor: IA · CC0 · noizelab.org
+bpm(70)
+
+$: chord("<Fmaj9 C/E Dm9 Bbmaj7>").anchor("c4").s("pad")
+  .attack(1.5).release(3).room(0.8).gain(0.45)
+$: n("0 4 7 9 11 9 7 4").scale("F4:major").s("bell")
+  .degrade(0.4).delay(0.5).room(0.7).gain(0.25)
+$: note("<f1 c2 d2 bb1>").s("sub").attack(0.5).release(2).gain(0.5)

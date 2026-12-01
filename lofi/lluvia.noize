@@ -1,0 +1,11 @@
+// Lo-fi bajo la lluvia · Lo-fi in the rain
+// 78 bpm · autor: IA · CC0 · noizelab.org
+bpm(78)
+
+$: s("bd ~ ~ bd ~ ~ bd ~, ~ ~ sd ~ ~ ~ sd ~").swing(0.4).crush(10).gain(0.8)
+$: s("hh*8").gain(0.25).swing(0.4).humanize(0.5)
+
+$: chord("<Dm9 G13 Cmaj9 Am7>").anchor("c4").s("piano")
+  .lpf(1800).room(0.4).gain(0.45).humanize(0.4)
+$: n("<0 2 4 [3 2]>*2").scale("D:dorian").s("bass").lpf(400).gain(0.6)
+$: s("noise").lpf(2500).hpf(1200).gain(0.04)

@@ -1,0 +1,11 @@
+// Techno industrial · Industrial techno
+// 130 bpm · autor: IA · CC0 · noizelab.org
+bpm(130)
+
+$: s("bd*4").shape(0.3).gain(1)
+$: s("[~ hh]*4").gain(0.35).hpf(4000)
+$: s("~ ~ rim ~ ~ rim ~ ~").gain(0.4).delay(0.3)
+$: s("cp").every(4, x => x.ply(2)).room(0.4).gain(0.5)
+
+$: note("<c1 c1 eb1 g0>*8").s("acid").lpf(sine.range(300, 2400).slow(8)).res(14).duck(0.7).gain(0.6)
+$: s("noise").lpf(1800).hpf(900).gain("<0 0 0 0.12>").room(0.6)

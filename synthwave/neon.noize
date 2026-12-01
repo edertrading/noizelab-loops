@@ -1,0 +1,9 @@
+// Synthwave neón · Neon synthwave
+// 100 bpm · autor: IA · CC0 · noizelab.org
+bpm(100)
+
+$: s("bd ~ ~ ~ sd ~ ~ ~, hh*8").gain(0.8).room(0.15)
+$: note("<a1 a1 f1 g1>*8").s("bass").lpf(900).duck(0.4).gain(0.7)
+$: chord("<Am F C G>").anchor("c4").s("supersaw").detune(1.4)
+  .lpf(2400).room(0.4).gain(0.35).duck(0.4)
+$: n("<0 2 4 7>*4").scale("A4:minor").s("lead").delay(0.4).gain(0.3)

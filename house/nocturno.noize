@@ -1,0 +1,14 @@
+// House nocturno · Late-night house
+// 124 bpm · autor: IA · CC0 · noizelab.org
+bpm(124)
+
+$: s("bd*4").gain(0.95)
+$: s("~ cp ~ cp").room(0.2)
+$: s("[~ oh]*4").gain(0.4)
+$: s("hh*16").gain(0.18).degrade(0.3)
+
+$: note("<[c2 c3]*4 [a1 a2]*4 [f1 f2]*4 [g1 g2]*4>")
+  .s("bass").lpf(520).legato(0.6).duck(0.6)
+
+$: chord("<Cm9 Abmaj7 Fm9 G7>").anchor("c4")
+  .s("keys").room(0.35).gain(0.5).duck(0.5)
